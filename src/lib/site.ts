@@ -15,7 +15,7 @@ export const HOME_TITLE = `${SITE_NAME} | Cement Plant Intelligence & Predictive
 
 /** Home page meta description (also the default for pages without their own), at most ~160 characters. */
 export const HOME_DESCRIPTION =
-    'Cemtrix AI is the AI platform for cement plants: AI-powered learning, plant intelligence and predictive maintenance for your people, performance and assets.';
+    'Cemtrix AI is the AI platform for cement plants: AI-powered learning, plant intelligence, predictive maintenance and on-premises AI knowledge management.';
 
 /**
  * Open Graph fields every page shares. Next.js merges `openGraph` shallowly: a page that sets its

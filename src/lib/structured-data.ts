@@ -24,7 +24,7 @@ export function organizationJsonLd(): JsonLdObject {
         url: SITE_URL,
         logo: `${SITE_URL}/assets/logo.png`,
         description:
-            'Cemtrix AI (CEMTRIX) is an AI-powered industrial technology company that helps cement plants improve workforce capability, plant performance and equipment reliability with AI-powered learning, operational intelligence and predictive maintenance.',
+            'Cemtrix AI (CEMTRIX) is an AI-powered industrial technology company that helps cement plants improve workforce capability, plant performance and equipment reliability with AI-powered learning, operational intelligence and predictive maintenance, plus Memora AI, an on-premises AI knowledge management platform for any industry.',
     };
 }
 

@@ -8,6 +8,7 @@ const serviceLinks = [
   { label: "Learning platform", href: "/products/learning-platform" },
   { label: "Plant Intelligence", href: "/products/plant-platform" },
   { label: "Condition Intelligence", href: "#condition-intelligence" },
+  { label: "Memora AI", href: "/products/memora-ai" },
 ]
 
 // No "Products" entry: the products column above already lists them.
@@ -56,7 +57,8 @@ export function Footer() {
             <p className="max-w-sm leading-relaxed text-gray-400 my-6">
               CEMTRIX helps cement plants improve workforce capability, plant
               performance and equipment reliability with AI-powered learning,
-              operational intelligence and predictive maintenance.
+              operational intelligence and predictive maintenance, plus Memora AI
+              for on-premises knowledge management.
             </p>
             {/* LinkedIn button removed until the company page exists (it pointed to linkedin.com).
                 To restore it, add the real company page URL and the assets/linkedin.svg icon. */}

@@ -39,6 +39,7 @@ const storyPoints = [
     'SMARTCEM closes workforce competency gaps and preserves critical expertise.',
     'Plant Intelligence unifies production, energy, quality and maintenance data into one source of truth.',
     'Condition Intelligence turns existing sensor data and condition reports into health scores and early warnings.',
+    'Memora AI turns documents, reports and archives into an on-premises knowledge base with cited answers.',
     'Every deployment is configured to the plant’s own processes, data and priorities.',
 ];
 
@@ -305,7 +306,7 @@ export default function AboutClient() {
                         </p>
                         <p className="mt-4 leading-relaxed text-gray-400">
                             Cemtrix AI was built to close these gaps. It combines AI, machine learning and deep
-                            cement-industry expertise in three integrated products, powered by the proprietary
+                            cement-industry expertise in four integrated products, powered by the proprietary
                             CEMTRIX AI Engine.
                         </p>
                     </motion.div>

@@ -42,8 +42,8 @@ export function Hero() {
               style={{ animationDelay: "0.2s" }}
             >
               Cemtrix AI delivers intelligent solutions across workforce
-              development, plant performance, and predictive maintenance
-              turning operational data and organizational knowledge into
+              development, plant performance, predictive maintenance and
+              knowledge management, turning operational data and organizational knowledge into
               measurable business value.
             </p>
           </div>

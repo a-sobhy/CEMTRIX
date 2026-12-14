@@ -132,6 +132,9 @@ OUR SOLUTIONS:
 * Condition Intelligence - Predictive Maintenance & Asset Reliability
   Predict issues, reduce downtime and extend asset life with AI.
 
+* Memora AI - AI-Powered Knowledge Management
+  Turn your documents into an on-premises knowledge base with cited answers.
+
 WHILE YOU WAIT, EXPLORE CEMTRIX:
 - Visit our Website: https://cemtrix.ai
 - Explore our AI Solutions: https://cemtrix.ai/#products
@@ -235,6 +238,7 @@ www.cemtrix.ai | demo@cemtrix.ai
         const icnGraduationCap = this.iconCircle('graduation-cap-white', 'Learning', 24, 32, '#7c3aed');
         const icnBarChart = this.iconCircle('bar-chart-white', 'Analytics', 24, 32, '#3b5bdb');
         const icnSettings = this.iconCircle('settings-white', 'Maintenance', 24, 32, '#0d9488');
+        const icnFileSearch = this.iconCircle('file-search-white', 'Knowledge', 24, 32, '#ea580c');
 
         // "While you wait" — coloured icons on light background
         const icnGlobe = this.iconCircle('globe-blue', 'Website', 24, 32, '#eff6ff');
@@ -352,7 +356,7 @@ www.cemtrix.ai | demo@cemtrix.ai
               <tr>
 
                 <!-- SMARTCEM -->
-                <td width="33%" valign="top"
+                <td width="50%" valign="top"
                     style="padding:16px 12px;
                            border-right:1px solid #dfdfdf;">
                   <table cellpadding="0" cellspacing="0" border="0">
@@ -378,9 +382,7 @@ www.cemtrix.ai | demo@cemtrix.ai
                 </td>
 
                 <!-- CEMTRIX Intelligence -->
-                <td width="33%" valign="top"
-                    style="padding:16px 12px;
-                           border-right:1px solid #dfdfdf;">
+                <td width="50%" valign="top" style="padding:16px 12px;">
                   <table cellpadding="0" cellspacing="0" border="0">
                     <tr>
                       <td valign="top" style="padding-right:12px;">
@@ -403,8 +405,14 @@ www.cemtrix.ai | demo@cemtrix.ai
                   </table>
                 </td>
 
+              </tr>
+              <tr>
+
                 <!-- Condition Intelligence -->
-                <td width="34%" valign="top" style="padding:16px 12px;">
+                <td width="50%" valign="top"
+                    style="padding:16px 12px;
+                           border-top:1px solid #dfdfdf;
+                           border-right:1px solid #dfdfdf;">
                   <table cellpadding="0" cellspacing="0" border="0">
                     <tr>
                       <td valign="top" style="padding-right:12px;">
@@ -421,6 +429,32 @@ www.cemtrix.ai | demo@cemtrix.ai
                                   line-height:1.5;">
                           Predict issues, reduce downtime and extend asset life
                           with AI.
+                        </p>
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+
+                <!-- Memora AI -->
+                <td width="50%" valign="top"
+                    style="padding:16px 12px;
+                           border-top:1px solid #dfdfdf;">
+                  <table cellpadding="0" cellspacing="0" border="0">
+                    <tr>
+                      <td valign="top" style="padding-right:12px;">
+                        ${icnFileSearch}
+                      </td>
+                      <td valign="top">
+                        <p style="margin:0 0 2px;font-size:15px;font-weight:700;
+                                  color:#ea580c;">Memora AI</p>
+                        <p style="margin:0 0 6px;font-size:12px;font-weight:600;
+                                  color:#1a202c;line-height:1.3;">
+                          AI-Powered Knowledge Management
+                        </p>
+                        <p style="margin:0;font-size:12px;color:#4a5568;
+                                  line-height:1.5;">
+                          Turn your documents into an on-premises knowledge base
+                          with cited answers.
                         </p>
                       </td>
                     </tr>

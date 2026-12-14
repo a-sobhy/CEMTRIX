@@ -13,7 +13,12 @@ export const faqs: FaqItem[] = [
     {
         id: 'what-is-cemtrix-ai',
         question: 'What is Cemtrix AI?',
-        answer: 'Cemtrix AI (CEMTRIX) is an AI-powered industrial technology company for the cement industry. It combines artificial intelligence, machine learning and deep cement-industry expertise in three integrated AI products: SMARTCEM for workforce learning, Plant Intelligence for plant performance, and Condition Intelligence for predictive maintenance.',
+        answer: 'Cemtrix AI (CEMTRIX) is an AI-powered industrial technology company for the cement industry. It combines artificial intelligence, machine learning and deep cement-industry expertise in four integrated AI products: SMARTCEM for workforce learning, Plant Intelligence for plant performance, Condition Intelligence for predictive maintenance, and Memora AI for on-premises knowledge management.',
+    },
+    {
+        id: 'what-is-memora-ai',
+        question: 'What is Memora AI?',
+        answer: 'Memora AI is an on-premises, AI-powered knowledge management platform for any team and any industry. It turns documents, reports, policies, manuals and archives into a searchable, answerable knowledge base, with every answer cited back to the passage it came from. It handles 50+ source types, extracts Arabic text and tables from scanned documents with GPU OCR, and runs on local AI models on your own infrastructure, so your data never leaves the network.',
     },
     {
         id: 'what-is-smartcem',
