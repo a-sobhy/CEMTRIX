@@ -59,7 +59,7 @@ export const whoWeAre = {
         'CEMTRIX is an AI-powered industrial technology company. We combine artificial intelligence, machine learning and deep cement-industry expertise to strengthen workforce capability, operational performance and asset reliability.',
     stats: [
         { value: '25+', label: 'AI, software and cement specialists' },
-        { value: '3', label: 'integrated AI products' },
+        { value: '4', label: 'integrated AI products' },
         { value: '1', label: 'proprietary CEMTRIX AI Engine' },
     ],
     tailored: {

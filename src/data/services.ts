@@ -1,5 +1,6 @@
 import { ConditionIntelligenceVisual } from '@/components/services/ConditionIntelligenceVisual';
-import { BarChart3, Brain, CircleFadingArrowUp, Clock, DollarSign, LucideBadgeDollarSign, Scale, UserCheck, Users, Zap } from 'lucide-react';
+import { MemoraVisual } from '@/components/services/MemoraVisual';
+import { BarChart3, Brain, CircleFadingArrowUp, Clock, Cpu, DollarSign, Files, FolderLock, LucideBadgeDollarSign, MessagesSquare, Scale, ScanText, UserCheck, Users, WandSparkles, Zap } from 'lucide-react';
 import { BenefitItem } from "../components/benefits/data";
 import { AIAssistantVisual } from "../components/services/AIAssistantVisual";
 import { WorkflowVisual } from "../components/services/WorkflowVisual";
@@ -215,5 +216,75 @@ export const services: ServiceData[] = [
         ],
         Visual: ConditionIntelligenceVisual,
         readMore: false
+    },
+    {
+        id: "memora-ai",
+        category: "Memora AI",
+        title: "AI-Powered Knowledge Management",
+        description:
+            "Institutional memory, on-premises.\nFor any team, in any industry: documents, reports, policies, manuals and archives become a searchable, answerable knowledge base. Answers cite the passage they came from, and nothing leaves your network.",
+        metaTitle: "Memora AI – On-Premises AI Knowledge Base",
+        metaDescription: "Memora AI turns any organization's documents into an on-premises AI knowledge base with cited answers, Arabic OCR and local models. Nothing leaves your network.",
+        fullDescription: "Memora turns your organization's documents, reports, policies, manuals, correspondence and archives into a searchable, answerable knowledge base. It works for any team and any industry, from operations and engineering to legal, finance and HR. It runs entirely on-premises, on your own GPU capacity, and your data never leaves the network. Capture institutional memory, from procedures and reports to historical records, and make it instantly searchable without exposing sensitive content to third-party AI providers.",
+        features: ["100% On-Premises", "50+ Source Types", "Interface in 8+ Languages"],
+        benefits: true,
+        detailedBenefits: [
+            {
+                icon: FolderLock,
+                title: 'Vaults',
+                description: 'Knowledge organised into separate spaces, each with its own access boundary.',
+                stat: 'Scoped',
+                statLabel: 'Access per vault',
+                color: '#3b82f6',
+                accent: '#06b6d4',
+            },
+            {
+                icon: Files,
+                title: '50+ Source Types',
+                description: 'Documents, spreadsheets, audio, video, web articles, URLs and raw text.',
+                stat: '50+',
+                statLabel: 'Source Types',
+                color: '#8b5cf6',
+                accent: '#ec4899',
+            },
+            {
+                icon: MessagesSquare,
+                title: 'Ask, Search & Chat',
+                description: 'RAG-powered question answering and vector search across the vault, with conversational answers cited back to the passage they came from.',
+                stat: 'Cited',
+                statLabel: 'Answers',
+                color: '#f97316',
+                accent: '#ef4444',
+            },
+            {
+                icon: ScanText,
+                title: 'GPU OCR',
+                description: 'Arabic and table-aware extraction from scanned documents at GPU speed.',
+                stat: 'Arabic',
+                statLabel: 'Table-Aware OCR',
+                color: '#22c55e',
+                accent: '#10b981',
+            },
+            {
+                icon: Cpu,
+                title: 'Local Models',
+                description: '8+ model providers served locally via Ollama. No external inference call, ever.',
+                stat: '8+',
+                statLabel: 'Model Providers',
+                color: '#6366f1',
+                accent: '#8b5cf6',
+            },
+            {
+                icon: WandSparkles,
+                title: 'Notes & Custom Transforms',
+                description: 'Your own prompts applied at scale to summarise, extract, classify and translate, with AI-generated or analyst-written notes kept alongside the source material.',
+                stat: 'At Scale',
+                statLabel: 'Your Own Prompts',
+                color: '#ec4899',
+                accent: '#f43f5e',
+            },
+        ],
+        Visual: MemoraVisual,
+        readMore: true
     },
 ]

@@ -69,9 +69,9 @@ export function Services() {
             variants={fadeInUp}
             className="text-gray-400 text-md lg:text-xl max-w-2xl mx-auto"
           >
-            From workforce learning to plant performance and predictive
-            maintenance, Cemtrix AI turns your plant&apos;s data and expertise
-            into measurable business value.
+            From workforce learning, plant performance and predictive
+            maintenance to knowledge management, Cemtrix AI turns your data
+            and expertise into measurable business value.
           </motion.p>
         </motion.div>
 
